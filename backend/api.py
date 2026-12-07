@@ -3,6 +3,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 from typing import Optional
+import os
 import traceback
 
 from main import evaluate_ai_response
@@ -16,14 +17,17 @@ app = FastAPI(
 
 
 # CORS configuration
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=[
+allowed_origins = {
     "http://localhost:5173",
     "http://127.0.0.1:5173",
     "https://responsevalidation-xi.vercel.app",
-    "https://responsevalidation-m4qy5lb15-pragatipachbhai035-4589.vercel.app"
-],
+}
+extra_origins = os.getenv("ALLOWED_ORIGINS", "")
+allowed_origins.update(origin.strip() for origin in extra_origins.split(",") if origin.strip())
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=sorted(allowed_origins),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

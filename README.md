@@ -16,9 +16,11 @@
 
 The React frontend is deployed on Vercel. The FastAPI backend can be run locally or deployed separately on Render.
 
-## Demonstration
+The application is deployed using Vercel (Frontend) and Render (Backend).
 
-Run the application locally using the setup instructions below, then submit a question and AI response to inspect each agent's score and explanation.
+## Project Demo Video
+
+https://drive.google.com/file/d/1eVNXfnm_8ZsWNku04IEy4eXgNI0xoffV/view
 
 ## 1. Project Overview
 
@@ -601,6 +603,18 @@ http://localhost:5173
 ```
 
 Keep both the backend and frontend servers running during live evaluation.
+
+### 10.6 Render Deployment
+
+Deploy the repository using [render.yaml](render.yaml):
+
+1. Create a new Render Web Service from this GitHub repository.
+2. Render will detect `render.yaml` and use `backend` as the service root.
+3. Set `GEMINI_API_KEY` in the Render environment settings.
+4. Set `GEMINI_MODEL` to the Gemini model enabled for the API key.
+5. Set `ALLOWED_ORIGINS` to the deployed frontend URL.
+
+The backend health endpoint is `/health`, and the evaluation endpoint is `/evaluate`.
 
 ---
 

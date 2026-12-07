@@ -32,7 +32,7 @@ export const TopNavbar: React.FC<TopNavbarProps> = ({ collapsed, isBackendConnec
     if (path === '/knowledge-base') return { title: 'Knowledge Base', sub: 'Grounding Corpora & Vector Index' };
     if (path === '/analytics') return { title: 'Analytics & Reports', sub: 'Quality Distributions & Hallucination Trends' };
     if (path === '/batch-evaluation') return { title: 'Batch Evaluation', sub: 'Dataset Scaled Audits' };
-    return { title: 'AI Response Quality Evaluation System', sub: 'Infosys Springboard Project' };
+    return { title: 'AI Response Quality Evaluation System', sub: 'Response Validation Workspace' };
   };
 
   const breadcrumb = getBreadcrumb();

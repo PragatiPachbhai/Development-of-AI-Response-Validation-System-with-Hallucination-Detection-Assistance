@@ -16,11 +16,11 @@
 
 The React frontend is deployed on Vercel. The FastAPI backend can be run locally or deployed separately on Render.
 
-The application is deployed using Vercel (Frontend) and Render (Backend).
+The React frontend is deployed on Vercel. Render deployment configuration is included for the FastAPI backend.
 
-## Project Demo Video
+## Demonstration
 
-https://drive.google.com/file/d/1eVNXfnm_8ZsWNku04IEy4eXgNI0xoffV/view
+Run the application locally using the setup instructions below, then submit a question and AI response to inspect each agent's score and explanation.
 
 ## 1. Project Overview
 

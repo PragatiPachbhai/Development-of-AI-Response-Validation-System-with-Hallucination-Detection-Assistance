@@ -21,7 +21,8 @@ app.add_middleware(
     allow_origins=[
     "http://localhost:5173",
     "http://127.0.0.1:5173",
-    "https://development-of-ai-response-validati-mu.vercel.app"
+    "https://responsevalidation-xi.vercel.app",
+    "https://responsevalidation-m4qy5lb15-pragatipachbhai035-4589.vercel.app"
 ],
     allow_credentials=True,
     allow_methods=["*"],

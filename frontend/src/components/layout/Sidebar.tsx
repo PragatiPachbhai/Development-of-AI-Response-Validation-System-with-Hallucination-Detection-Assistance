@@ -95,7 +95,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             {!collapsed && (
               <div className="flex flex-col truncate">
                 <span className="text-sm font-bold text-slate-900 tracking-tight leading-none">
-                  AI Eval Sentinel
+                  AI Response Evaluator
                 </span>
               </div>
             )}
@@ -221,7 +221,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
           <div className="w-full max-w-sm rounded-2xl bg-white p-6 shadow-xl">
             <div className="mb-4">
               <h2 className="text-lg font-bold text-slate-900">
-                Welcome to AI Eval Sentinel
+                Welcome to AI Response Evaluator
               </h2>
 
               <p className="mt-1 text-sm text-slate-500">

@@ -187,7 +187,7 @@ export const AppLayout: React.FC = () => {
       <Modal
         isOpen={isHelpOpen}
         onClose={() => setIsHelpOpen(false)}
-        title="Infosys Springboard AI Response Quality Evaluator"
+        title="AI Response Quality Evaluator"
         subtitle="End-to-End Multi-Agent Architecture & Verification Protocol"
         maxWidth="2xl"
       >

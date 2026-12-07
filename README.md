@@ -10,17 +10,15 @@
 </p>
 
 ---
-## 🚀 Live Demo
+## Live Application
 
-Experience the deployed AI Eval Sentinel application:
+**[Open the deployed frontend](https://responsevalidation-xi.vercel.app/)**
 
-**[Launch AI Eval Sentinel](https://development-of-ai-response-validati-mu.vercel.app/)**
+The React frontend is deployed on Vercel. The FastAPI backend can be run locally or deployed separately on Render.
 
-The application is deployed using Vercel (Frontend) and Render (Backend).
+## Demonstration
 
-## Project Demo Video
-
-https://drive.google.com/file/d/1eVNXfnm_8ZsWNku04IEy4eXgNI0xoffV/view
+Run the application locally using the setup instructions below, then submit a question and AI response to inspect each agent's score and explanation.
 
 ## 1. Project Overview
 
@@ -502,7 +500,7 @@ Install the following:
 ### 10.2 Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/PragatiPachbhai/Development-of-AI-Response-Validation-System-with-Hallucination-Detection-Assistance.git
 ```
 
 Navigate to the project directory:
@@ -891,7 +889,7 @@ The developed system provides a foundation for further research into automated A
 
 **Primary Technologies:** Python, React, TypeScript, FastAPI, Google Gemini API, Sentence Transformers, and FAISS.
 
-**Repository:** Add your GitHub repository URL here.
+**Repository:** https://github.com/PragatiPachbhai/Development-of-AI-Response-Validation-System-with-Hallucination-Detection-Assistance
 
 ---
 
@@ -905,4 +903,4 @@ We also acknowledge the guidance and support provided during the Infosys Springb
 
 ## License
 
-Add the appropriate license information before publishing this repository. Do not claim a license unless one has actually been selected and added to the repository.
+This repository includes the MIT License in [LICENSE](LICENSE).
